@@ -1,0 +1,11 @@
+Model Information:
+* title:	Porsche 911 GT2 RS (996)
+* source:	https://sketchfab.com/3d-models/porsche-911-gt2-rs-996-2f39754f878b4c82ba0c0b938eeafc15
+* author:	Mona x Supercars (https://sketchfab.com/Car2022)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Porsche 911 GT2 RS (996)" (https://sketchfab.com/3d-models/porsche-911-gt2-rs-996-2f39754f878b4c82ba0c0b938eeafc15) by Mona x Supercars (https://sketchfab.com/Car2022) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

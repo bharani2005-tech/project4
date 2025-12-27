@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Porsche Showcase</title>
+
+  <!-- Online Favicon (Porsche Logo) -->
+  <link rel="icon" href="https://1000logos.net/wp-content/uploads/2018/02/Porsche-Logo.png" type="image/png" />
+
+  <!-- Open Graph Porsche Image for Social Media Sharing -->
+  <meta property="og:title" content="Porsche Showcase" />
+  <meta property="og:description" content="Explore the design and performance of the Porsche SF90 Stradale." />
+  <meta property="og:image" content="https://cdn.motor1.com/images/mgl/0ANVX/s3/porsche-911-gt3-rs.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourwebsite.com" /> <!-- Replace with your actual URL -->
+
+  <!-- Font Awesome CDN -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #ffffcc;
+      background-image: repeating-linear-gradient(
+          to right,
+          transparent 0 100px,
+          #25283b22 100px 101px
+        ),
+        repeating-linear-gradient(
+          to bottom,
+          transparent 0 100px,
+          #25283b22 100px 101px
+        );
+      font-family: sans-serif;
+    }
+
+    body::before {
+      position: absolute;
+      width: min(1400px, 90vw);
+      top: 10%;
+      left: 50%;
+      height: 90%;
+      transform: translateX(-50%);
+      content: '';
+      background-image: url('https://www.hdcarwallpapers.com/thumbs/2020/porsche_911_turbo_s_2021_4k_8k_hd-HD.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: top center;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    /* Social Icons Container */
+    .social-icons-left {
+      position: fixed;
+      top: 50%;
+      left: 15px;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      background-color: #111;
+      padding: 15px 8px;
+      border-radius: 10px;
+      z-index: 1000;
+    }
+
+    .social-icons-left a {
+      color: white;
+      font-size: 22px;
+      margin: 10px 0;
+      text-align: center;
+      transition: transform 0.3s ease, color 0.3s ease;
+    }
+
+    .social-icons-left a:hover {
+      color: #1da1f2;
+      transform: scale(1.3);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+
+    .des {
+      max-width: 500px;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    button#showmore {
+      text-size-adjust: 50%;
+      margin-top: 30px;
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: 1px solid #000;
+      background-color: transparent;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button#showmore:hover {
+      background-color: #000;
+      color: #fff;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      padding: 20px;
+      background: transparent;
+    }
+
+    header img {
+      height: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Online Porsche Logo -->
+  <header>
+    <img src="https://1000logos.net/wp-content/uploads/2018/02/Porsche-Logo.png" alt="Car Logo" />
+  </header>
+
+  <!-- Social Media Icons with Labels -->
+  <div class="social-icons-left">
+    <a href="https://www.instagram.com/porsche/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.facebook.com/porsche/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://twitter.com/porsche" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+    <a href="https://www.porsche.com/international/contactandinformation/contact/" target="_blank" aria-label="Customer Support"><i class="fas fa-headset"></i></a>
+  </div>
+
+  <!-- Content Section -->
+  <div class="slider contentOneAction">
+    <div id="dCanvas"></div>
+
+    <div class="contentOne">
+      <h1>PORSCHE 911 GT2</h1>
+      <div class="des">
+        <b>From the moment the engine ignites, a Porsche announces its presence not with noise, but with purpose.
+        It is not merely a car—it’s a legacy on wheels, sculpted by decades of engineering mastery and
+        motorsport heritage. Whether it's the iconic 911 carving mountain roads or the electrifying Taycan
+        redefining performance in silence, Porsche delivers a driving experience that transcends speed—it
+        evokes emotion. With a silhouette that commands attention and technology that anticipates your every
+        move, a Porsche isn’t just driven. It’s lived.</b>
+      </div>
+    </div>
+
+    <div class="contentTwo">
+      <ul>
+        <li>
+          <span>V8</span>
+          <span>ENGINE</span>
+        </li>
+        <li>
+          <span>2.5 sec</span>
+          <span>0-100 KM/H</span>
+        </li>
+        <li>
+          <span>2120 kW</span>
+          <span>EDRIVE POWER</span>
+        </li>
+        <li>
+          <span>1000 cv</span>
+          <span>MAXIMUM POWER @ 7500 RPM</span>
+        </li>
+      </ul>
+    </div>
+
+    <button id="showmore">Show more</button>
+  </div>
+
+  <!-- JavaScript (Three.js or other functionality) -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
